@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+
+{% block extrahead %}
+  <!-- Material 将仓库星标/Fork 数缓存在 sessionStorage 中且不会过期，同一标签页内不会刷新；
+       此处在主题脚本读取前清除超过 5 分钟的缓存，使其重新请求 GitHub API -->
+  <script>
+    (function () {
+      try {
+        var TTL = 5 * 60 * 1000, TS_KEY = "thu53.__source_ts", now = Date.now();
+        var ts = Number(sessionStorage.getItem(TS_KEY) || 0);
+        if (now - ts < TTL) return;
+        Object.keys(sessionStorage).forEach(function (k) {
+          if (/\.__source$/.test(k)) sessionStorage.removeItem(k);
+        });
+        sessionStorage.setItem(TS_KEY, String(now));
+      } catch (e) {}
+    })();
+  </script>
+{% endblock %}

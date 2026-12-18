@@ -12,6 +12,7 @@ hide:
   <div class="hero__actions">
     <a class="hero__button hero__button--primary" href="#办事入口">开始浏览 ↓</a>
     <a class="hero__button" href="https://github.com/dujh22/THUCS53">访问 GitHub ↗</a>
+    <a class="hero__button" href="班/班级成员/">👥 班级成员通讯录 →</a>
   </div>
 </section>
 
@@ -51,8 +52,6 @@ hide:
     <p>党支书、带班助理常务清单与岗位经验传承</p>
   </a>
 </div>
-
-<p class="portal-more">👥 查找同学？进入 <a href="班/班级成员/">班级成员通讯录</a></p>
 
 <p class="section-kicker">COLLECTIVE HONORS</p>
 

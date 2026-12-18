@@ -15,6 +15,7 @@ site_dir: build/site
 not_in_nav: |
   党/image/*
   活动/image/*
+  班/成员介绍/*
 
 theme:
   name: material
@@ -110,6 +111,7 @@ nav:
       - 通知: 班/通知.md
       - 班级业务: 班/班级业务.md
       - 班级成员: 班/班级成员.md
+      - 成员介绍: 班/成员介绍/index.md
       - 研工组周会信息公示: 班/研工组周会信息公示.md
       - 拟毕业情况: 班/拟毕业情况.md
   - 活动:

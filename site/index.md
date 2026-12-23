@@ -6,6 +6,7 @@ hide:
 ---
 
 <section class="hero">
+  <a class="hero__star" href="https://github.com/dujh22/THUCS53">⭐ 喜欢这个项目？点个 Star 支持我们 →</a>
   <p class="hero__eyebrow">清华大学计算机系 · 计研五三</p>
   <h1>同心致远<br>向新而行</h1>
   <p class="hero__lead">这里是计研五三支部的公开信息与工作档案。从党团建设到班级服务，从组织生活到经验传承，记录每一次共同成长。</p>

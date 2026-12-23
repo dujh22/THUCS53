@@ -100,6 +100,8 @@ html { scroll-behavior: smooth; }
 }
 .hero::before { width: 25rem; height: 25rem; right: -8rem; top: -11rem; }
 .hero::after { width: 13rem; height: 13rem; right: 2rem; top: -5rem; }
+.hero__star { display: inline-flex; align-items: center; box-sizing: border-box; max-width: 100%; margin: 0 0 1.1rem; padding: .42rem .78rem; border: 1px solid rgba(216,168,78,.48); border-radius: 999px; color: #f7dfae !important; background: rgba(216,168,78,.12); box-shadow: 0 6px 18px rgba(0,0,0,.12); font-size: .78rem; font-weight: 700; line-height: 1.5; overflow-wrap: anywhere; text-decoration: none !important; transition: transform .2s ease, background .2s ease, border-color .2s ease, box-shadow .2s ease; }
+.hero__star:hover { transform: translateY(-1px); border-color: rgba(216,168,78,.8); background: rgba(216,168,78,.2); box-shadow: 0 8px 22px rgba(0,0,0,.18); }
 .hero__eyebrow { margin: 0 0 1.2rem; color: #a9ded7; font-size: .73rem; font-weight: 750; letter-spacing: .13em; text-transform: uppercase; }
 .hero h1 { max-width: 12ch; margin: 0; color: #fff; font-size: clamp(2.55rem, 8vw, 5.25rem); font-weight: 820; line-height: .98; letter-spacing: -.065em; }
 .hero__lead { max-width: 38rem; margin: 1.5rem 0 0; color: rgba(255,255,255,.82); font-size: clamp(.95rem, 2vw, 1.15rem); line-height: 1.8; }
@@ -138,6 +140,7 @@ html { scroll-behavior: smooth; }
 
 @media (max-width: 44rem) {
   .hero { min-height: 22rem; margin-inline: -.8rem; padding-top: 3.6rem; }
+  .hero__star { padding: .4rem .7rem; font-size: .72rem; }
   .portal-grid { grid-template-columns: 1fr; }
   .stat-grid { grid-template-columns: 1fr; }
   .md-typeset { font-size: .76rem; }

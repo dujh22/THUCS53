@@ -10,49 +10,57 @@
 
 修改合入 `main` 分支后，网站会在 1～2 分钟内自动更新，不需要你做任何部署。
 
-## 🚀 方式一：在 GitHub 网页上直接改（推荐，无需安装任何东西）
+## 🚀 方式一：在 GitHub 网页上修改自己的 Fork（推荐，无需安装任何东西）
 
-适合绝大多数同学。只需要一个 GitHub 账号（没有的话在 [github.com/signup](https://github.com/signup) 注册），**不需要事先 Fork，也不需要申请权限**。
+适合绝大多数同学。只需要一个 GitHub 账号（没有的话在 [github.com/signup](https://github.com/signup) 注册）。**请先 Fork 原仓库，不需要申请仓库写权限。**打开 [dujh22/THUCS53](https://github.com/dujh22/THUCS53)，点击右上角 **Fork**，在自己的账号下创建一份仓库副本；创建后确认地址栏跳转到 `https://github.com/<你的用户名>/THUCS53`。后文链接中的 `<你的用户名>` 都要换成你自己的 GitHub 用户名，**不要换成 `dujh22`**；编辑、上传和提交都在自己的 Fork 中完成。
 
-1. 登录 GitHub，打开自己的介绍页编辑链接（把最后的姓名换成你自己的）：
-   `https://github.com/dujh22/THUCS53/edit/main/班/成员介绍/杜晋华.md`
-   也可以进入 [班/成员介绍 目录](https://github.com/dujh22/THUCS53/tree/main/班/成员介绍)，点开自己的文件，再点右上角的 ✏️ 铅笔图标。
-2. 第一次编辑时 GitHub 会提示 *"You need to fork this repository"*，点击 **Fork this repository**。GitHub 会自动在你的账号下复制一份仓库，你不需要手动操作 Fork。
-3. 在编辑框里写内容，可以切到 **Preview** 预览效果。
-4. 点击右上角绿色的 **Commit changes…**，简单写一句说明（如“更新杜晋华介绍页”），然后点 **Propose changes**。
-5. 在接下来的页面点击 **Create pull request**（简称 PR），确认提交。
+1. 登录 GitHub，打开自己 Fork 中的介绍页编辑链接（把最后的姓名换成你自己的）：
+   `https://github.com/<你的用户名>/THUCS53/edit/main/班/成员介绍/杜晋华.md`
+   也可以进入自己 Fork 中的 `https://github.com/<你的用户名>/THUCS53/tree/main/班/成员介绍`，点开自己的文件，再点右上角的 ✏️ 铅笔图标。
+2. 在编辑框里写内容，可以切到 **Preview** 预览效果。
+3. 点击右上角绿色的 **Commit changes…**，简单写一句说明（如“更新杜晋华介绍页”），通常选择 **Commit directly to the main branch.**，提交到自己 Fork 的 `main` 分支。
+4. 提交后点击 **Compare & pull request**，从自己的 Fork 向原仓库发起 Pull Request（简称 PR）。
+5. 在 PR 页面确认 **base repository** 为 `dujh22/THUCS53`、**base** 为 `main`，**head repository** 为自己的 Fork、**compare** 为 `main`，再点击 **Create pull request**。
 6. 等待管理员审核合并。合并后网站自动更新，你会在 GitHub 收到通知。
 
-**修改主页链接**时同理，打开 [`班/班级成员.md` 的编辑页](https://github.com/dujh22/THUCS53/edit/main/班/班级成员.md)，用 `Ctrl/Cmd + F` 搜自己的名字，改掉对应行的 `—` 即可。
+**修改主页链接**时同理，先在自己的 Fork 中打开 `https://github.com/<你的用户名>/THUCS53/edit/main/班/班级成员.md`，用 `Ctrl/Cmd + F` 搜自己的名字，改掉对应行的 `—`；提交到自己的 `main` 后，再从 Fork 向原仓库发 PR。
 
-**上传图片**：进入 [班/成员介绍 目录](https://github.com/dujh22/THUCS53/tree/main/班/成员介绍)，点击 **Add file → Upload files**，把图片拖进去（建议命名为 `姓名-xxx.png`），同样走 Propose changes → Create pull request。然后在介绍页中用 `![说明](姓名-xxx.png)` 引用。
+**上传图片**：在自己的 Fork 中进入 `https://github.com/<你的用户名>/THUCS53/tree/main/班/成员介绍`，点击 **Add file → Upload files**，把图片拖进去（建议命名为 `姓名-xxx.png`），在自己的 `main` 上提交后，从 Fork 向原仓库发 PR。然后在介绍页中用 `![说明](姓名-xxx.png)` 引用。
 
-**如果名单里没有你**：在 [班/成员介绍 目录](https://github.com/dujh22/THUCS53/tree/main/班/成员介绍) 点 **Add file → Create new file**，文件名填 `姓名.md`，后续步骤同上。
+**如果名单里没有你**：在自己的 Fork 中打开 `https://github.com/<你的用户名>/THUCS53/tree/main/班/成员介绍`，点 **Add file → Create new file**，文件名填 `姓名.md`，在自己的 `main` 上提交后，再从 Fork 向原仓库发 PR。
 
-## 💻 方式二：在本地用 Git 修改（熟悉 Git 的同学）
+## 💻 方式二：在本地用 Git 修改（熟悉 Git 的同学常用）
 
-适合想在本地编辑器里写、或想先在本地预览网站效果的同学。
+适合想在本地编辑器里写、或想先在本地预览网站效果的同学。同样需要先 Fork 原仓库，后续操作都在自己的 Fork 中进行。
 
 ```bash
 # 1. 在 GitHub 页面右上角点 Fork，复制仓库到自己账号下，然后克隆你的 Fork
 git clone https://github.com/<你的用户名>/THUCS53.git
 cd THUCS53
 
-# 2. 新建分支并修改
+# 2. 记录原仓库地址：origin 是你的 Fork，upstream 是原仓库
+git remote add upstream https://github.com/dujh22/THUCS53.git
+git remote -v
+
+# 3. 新建分支并修改
 git checkout -b intro-<姓名拼音>
 # 编辑 班/成员介绍/<姓名>.md
 
-# 3.（可选）本地预览网站，浏览器打开 http://127.0.0.1:8000/THUCS53/
+# 4.（可选）本地预览网站，浏览器打开 http://127.0.0.1:8000/THUCS53/
 pip install -r requirements.txt
 scripts/build-site.sh serve
 
-# 4. 提交并推送到你自己的 Fork
+# 5. 提交并推送到你自己的 Fork
 git add 班/成员介绍/
 git commit -m "更新<姓名>介绍页"
 git push origin intro-<姓名拼音>
 ```
 
-推送后打开你 Fork 的 GitHub 页面，点击 **Compare & pull request → Create pull request** 即可。
+如果还修改了主页链接，提交前需要额外执行 `git add 班/班级成员.md`，因为上面的 `git add 班/成员介绍/` 只暂存成员介绍目录。
+
+`origin` 始终指向你的 Fork，`upstream` 用来记录原仓库地址；日常提交和推送只使用 `origin`，**不要推送到 `upstream`**。
+
+推送后打开你 Fork 的 GitHub 页面，点击 **Compare & pull request**；确认 PR 的 **base repository** 为 `dujh22/THUCS53`、**base** 为 `main`，head 为自己的 Fork 的 `intro-<姓名拼音>` 分支，再点击 **Create pull request**。
 
 之后再次修改前，先同步最新内容：在你 Fork 的 GitHub 页面点 **Sync fork → Update branch**，然后在本地执行 `git checkout main && git pull`。
 
@@ -63,7 +71,7 @@ git push origin intro-<姓名拼音>
 !!! note "协作者注意"
     直接推送到 `main` 会立即触发网站重新部署，推送前请确认内容无误。建议推送前在本地运行 `scripts/build-site.sh build` 检查构建是否通过。
 
-只修改自己介绍页的同学**不需要**申请协作者，用方式一即可。
+只修改自己介绍页的同学**不需要**申请协作者，用方式一或方式二均可。
 
 ## ❓ 常见问题
 
